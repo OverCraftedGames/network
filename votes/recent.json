@@ -1,6 +1,18 @@
 {
   "survival": [
     {
+      "name": "Viltox",
+      "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
+      "at": "2026-11-29T19:13:08.137Z",
+      "sites": 7
+    },
+    {
+      "name": "playerVin",
+      "uuid": "e6c453e633ed4373ba563e705b576978",
+      "at": "2026-11-29T15:31:26.921Z",
+      "sites": 7
+    },
+    {
       "name": "scopclaw",
       "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
       "at": "2026-11-29T09:40:56.286Z",
@@ -59,18 +71,6 @@
       "uuid": "b84e3160bdf04416a09fd5c3655ace34",
       "at": "2026-11-28T22:47:11.877Z",
       "sites": 7
-    },
-    {
-      "name": "ApathyOnHigh",
-      "uuid": "090bbbd7b602437199c5c04d9a2eed32",
-      "at": "2026-11-28T21:33:35.821Z",
-      "sites": 7
-    },
-    {
-      "name": "Kyladybug",
-      "uuid": "ab8c3313d148486f9b019b24c6c7719d",
-      "at": "2026-11-28T20:17:24.177Z",
-      "sites": 6
     }
   ]
 }
