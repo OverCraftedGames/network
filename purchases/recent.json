@@ -1,5 +1,9 @@
 [
   {
+    "name": "scopclaw",
+    "uuid": "5b4eaf002968493ca73a75d2b7679ca3"
+  },
+  {
     "name": "warbot45",
     "uuid": "5567ff3ce6d549f5924f75367705d38e"
   },
@@ -42,9 +46,5 @@
   {
     "name": "Wulaosuu",
     "uuid": "b77db96603bb481cb3857617a9b817cb"
-  },
-  {
-    "name": "ickyacky",
-    "uuid": "d434d20285d5409cb489a4a11a0a99fa"
   }
 ]
