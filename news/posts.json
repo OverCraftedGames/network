@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "id": "1577489482817732659",
+      "date": "2026-12-02T01:00:01.041000+00:00",
+      "edited": "2026-12-02T01:06:36.856000+00:00",
+      "title": "❄️ OCG Survival: December Update",
+      "tag": "Network",
+      "author": "Apathy",
+      "cover": null,
+      "images": [],
+      "html": "<p>The December patch is live. CarbonCorp™ thanks you for your continued productivity.</p>\n<p><strong>⏱️ Monthly Playtime Rewards</strong>: a new ladder that resets monthly and pays out automatically. Idle time doesn't count. Every tier gives cash and claim blocks, plus plushies at 2h, 12h and 48h and keys at 6h (Fishing), 24h (Carbon), 72h (Plasma), 120h (Fusion) and 200h (Iridium). Track it in <strong>/quests → Playtime Rewards</strong>.</p>\n<p><strong>📜 Quests</strong>: new monthly and daily quests are in. Check <strong>/quests</strong>.</p>\n<p><strong>⛏️ Resource World</strong>: mine in a fresh world through <strong>/rtp</strong> (Rank I+). The Resource World, Nether and End reset on the <strong>1st of every month</strong>, with a 30-minute warning. Nether and End are fresh for December.</p>\n<p><strong>🏗️ Build Comps</strong>: monthly themed creative builds with <strong>/buildcomp</strong>. In the last week of the month, rate plots from 1 to 5 stars (needs 2h+ playtime). Staff award prizes.</p>\n<p><strong>🚩 /claimflags</strong>: toggle protections on your claim. More flags unlock with each rank, from Glow up to Radiant.</p>\n<p><strong>🔱 Spear Enchants</strong>: 5 new (Flanking, Cavalry, Brace, Skewer and Boar Spear), and 26 existing enchants now work on spears.</p>\n<p><strong>💎 Carbon Legacy</strong>: former Carbon+ Lifetime supporters get the Carbon Legacy join message and the [OG] tag.</p>\n<p><strong>🛒 Store</strong>: store rewards now work network-wide. Unclaimed rewards carried over to <strong>/storerewards</strong>.</p>\n<p><strong>🎄 Christmas plushie pack:</strong> Reindeers, gifts, christmas trees and more! <strong>/shop</strong></p>\n<p><strong>🔧 Fixes</strong></p>\n<ul><li>Enchanting tables no longer re-enchant items that already have enchants, so elytras can't stack enchants anymore. Fresh items enchant as normal.</li><li>OCG+ and vote shop text now matches the real rewards: +2 vote keys for voting on every site, and 1,000 claim blocks.</li><li>Crafters can no longer craft SafariNets.</li><li>Codex catch-ups are no longer announced to the whole server.</li><li>Backpacks lost in Turkey Shoot are restored. Still missing yours? Open a ticket.</li></ul>\n<p><strong>📡 One more thing</strong>: CarbonCorp™ deep-space monitoring has picked up something heading our way. Nothing to worry about. Probably. More on <strong>Friday 11 December</strong>.</p>",
+      "excerpt": "The December patch is live. CarbonCorp™ thanks you for your continued productivity. ⏱️ Monthly Playtime Rewards: a new ladder that resets monthly and pays out automatically. Idle time doesn't count. Every tier gives…"
+    },
+    {
       "id": "1576414197536002093",
       "date": "2026-11-29T01:47:13.052000+00:00",
       "edited": "2026-11-29T02:18:55.434000+00:00",
