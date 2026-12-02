@@ -255,7 +255,7 @@ window.VOTE = {
           <div class="side-card surface">
             <p class="label">Recent voters</p>
             <div data-voters>${feedHtml()}</div>
-            <p class="muted small vote-feed-note">Updates every 15 minutes.</p>
+            <p class="muted small vote-feed-note">Updates a few times a day.</p>
           </div>
         </aside>
       </div>

@@ -31,7 +31,7 @@ Defaults to http://127.0.0.1:8020. Use this instead of a plain static server so 
 
 ## Sync jobs
 
-GitHub Actions, every 15 min, commit on change:
+GitHub Actions, commit on change. The cron asks for every 15 min, but GitHub only starts scheduled runs every ~8-24 hours on this repo. Run one by hand from the Actions tab (workflow_dispatch) when you need fresh data:
 
 - `sync-news.mjs` Discord announcements -> `news/posts.json` (`DISCORD_BOT_TOKEN`, `DISCORD_NEWS_CHANNEL_ID`)
 - `sync-purchases.mjs` recent buyers -> `purchases/recent.json` (`TEBEX_SECRET`)

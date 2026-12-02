@@ -1,7 +1,8 @@
 # Writes the latest voters to votes/recent.json (see scripts/sync-votes.mjs).
 # Needs one repository secret per server with VotingPlugin: VOTES_DB_SURVIVAL (and later
 # VOTES_DB_SKYBLOCK), each a mysql:// URL. Use a read-only database user if the host allows it.
-# A commit from this job redeploys GitHub Pages, so new voters show up within ~20 minutes.
+# A commit from this job redeploys GitHub Pages. GitHub throttles the schedule, so in practice
+# it runs a few times a day; use workflow_dispatch for an immediate refresh.
 name: Sync recent voters from VotingPlugin
 
 on:
