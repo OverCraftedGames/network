@@ -34,7 +34,7 @@ window.NETWORK = {
         ["key", "<b>1 T1 crate key</b> every month"],
         ["check", "<b>2,000 claim blocks</b> every month (Survival)"],
         ["vote", "<b>Double vote rewards</b>"],
-        ["check", "<b>/fly</b> in your own claims"],
+        ["check", "<b>/fly</b> in your own claims (Survival) and <b>island fly</b> (Skyblock)"],
         ["check", "<b>/shout</b> cooldown cut to <b>8 min</b>"],
         ["gem", "A <b>yellow bolt</b> by your name in chat and tab"]
       ]
@@ -48,7 +48,7 @@ window.NETWORK = {
         ["key", "<b>3 crate keys</b> every month: 2 T1, 1 T2"],
         ["check", "<b>4,000 claim blocks</b> every month (Survival)"],
         ["vote", "<b>Double vote rewards</b>"],
-        ["check", "<b>/fly</b> in your own claims"],
+        ["check", "<b>/fly</b> in your own claims (Survival) and <b>island fly</b> (Skyblock)"],
         ["check", "<b>/shout</b> cooldown cut to <b>6 min</b>"],
         ["gem", "A <b>pink bolt</b> by your name in chat and tab"]
       ]
@@ -61,7 +61,7 @@ window.NETWORK = {
         ["key", "<b>8 crate keys</b> every month: 3 T1, 2 T2, 2 T3, 1 T4"],
         ["check", "<b>8,000 claim blocks</b> every month (Survival)"],
         ["vote", "<b>Double vote rewards</b>"],
-        ["check", "<b>/fly</b> in your own claims"],
+        ["check", "<b>/fly</b> in your own claims (Survival) and <b>island fly</b> (Skyblock)"],
         ["check", "<b>/shout</b> cooldown cut to <b>4 min</b>"],
         ["gem", "A <b>teal bolt</b> by your name in chat and tab"]
       ]
@@ -114,15 +114,23 @@ window.NETWORK = {
       ],
       skyblock: [
         { title: "Island", perks: [
-          ["Island size bonus", ["+10", "+25", "+50", "+100", "+150"]],
-          ["Extra team members", ["+1", "+2", "+4", "+6", "+8"]],
-          ["Island homes", ["2", "3", "5", "8", "12"]]
+          ["Island size bonus (whole island, from the owner's rank)", ["+10", "+20", "+30", "+45", "+60"]],
+          ["Extra island members", ["+1", "+2", "+4", "+6", "+8"]],
+          ["Homes", ["2", "3", "5", "8", "12"]]
         ]},
         { title: "Commands", perks: [
           ["/hat", [true, true, true, true, true]],
           ["/craft and /enderchest", [false, true, true, true, true]],
-          ["/fly on your island", [false, false, true, true, true]],
+          ["Island fly (/is fly)", [false, false, true, true, true]],
           ["/nick", [false, false, false, true, true]]
+        ]},
+        { title: "Cosmetics", perks: [
+          ["Rank join messages", ["1 set", "2 sets", "3 sets", "4 sets", "5 sets"]],
+          ["Island spirit name styles", [false, "8 colours", "16 colours", "+ 6 gradients", "+ rainbow and shimmers"]],
+          ["Sky collector skins", [false, false, false, "Prism", "Prism and Radiant"]]
+        ]},
+        { title: "Extras", perks: [
+          ["Double vote keys", [false, false, false, true, true]]
         ]}
       ]
     }
