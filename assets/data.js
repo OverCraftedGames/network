@@ -18,7 +18,7 @@ window.NETWORK = {
       page: "skyblock",
       status: "soon",
       ip: "",
-      wiki: "",
+      wiki: "https://wiki.ocgames.xyz/skyblock/",
       blurb: "Start on a rock in the sky and build it into an empire. The next OCG server.",
       tags: ["Islands", "Coming soon"]
     }
