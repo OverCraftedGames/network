@@ -116,12 +116,14 @@ window.NETWORK = {
         { title: "Island", perks: [
           ["Island size bonus (whole island, from the owner's rank)", ["+10", "+20", "+30", "+45", "+60"]],
           ["Extra island members", ["+1", "+2", "+4", "+6", "+8"]],
-          ["Homes", ["2", "3", "5", "8", "12"]]
+          ["Homes", ["2", "3", "5", "8", "12"]],
+          ["Player vaults (/pv)", ["1", "2", "3", "4", "5"]]
         ]},
         { title: "Commands", perks: [
           ["/hat", [true, true, true, true, true]],
           ["/craft and /enderchest", [false, true, true, true, true]],
           ["Island fly (/is fly)", [false, false, true, true, true]],
+          ["/heads", [false, false, true, true, true]],
           ["/nick", [false, false, false, true, true]]
         ]},
         { title: "Cosmetics", perks: [
