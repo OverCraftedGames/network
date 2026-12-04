@@ -1,5 +1,9 @@
 [
   {
+    "name": "CuriousGeorgia",
+    "uuid": "c2d9419f3104404dabd26cc90afc983a"
+  },
+  {
     "name": "SlipstreamFlare",
     "uuid": "0bf35606a851473bb38bb713d4674fb2"
   },
@@ -34,10 +38,6 @@
   {
     "name": "sac_attack_20",
     "uuid": "b84e3160bdf04416a09fd5c3655ace34"
-  },
-  {
-    "name": "CuriousGeorgia",
-    "uuid": "c2d9419f3104404dabd26cc90afc983a"
   },
   {
     "name": "qwerty16393",
