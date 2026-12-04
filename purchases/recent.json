@@ -1,5 +1,9 @@
 [
   {
+    "name": "SlipstreamFlare",
+    "uuid": "0bf35606a851473bb38bb713d4674fb2"
+  },
+  {
     "name": "ZenithPawsDev",
     "uuid": "5d729a09e731417095b513cee3b5403d"
   },
@@ -42,9 +46,5 @@
   {
     "name": "ApathyOnHigh",
     "uuid": "090bbbd7b602437199c5c04d9a2eed32"
-  },
-  {
-    "name": "NolePaul",
-    "uuid": "b23502de347c4fa0abea6a36557f0374"
   }
 ]
