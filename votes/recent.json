@@ -1,6 +1,12 @@
 {
   "survival": [
     {
+      "name": "scopclaw",
+      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
+      "at": "2026-12-05T08:23:45.778Z",
+      "sites": 7
+    },
+    {
       "name": "SlipstreamFlare",
       "uuid": "0bf35606a851473bb38bb713d4674fb2",
       "at": "2026-12-05T06:54:52.320Z",
@@ -58,12 +64,6 @@
       "name": "Viltox",
       "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
       "at": "2026-12-04T10:26:09.494Z",
-      "sites": 7
-    },
-    {
-      "name": "scopclaw",
-      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
-      "at": "2026-12-04T09:00:39.272Z",
       "sites": 7
     },
     {
