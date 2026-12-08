@@ -1,15 +1,63 @@
 {
   "survival": [
     {
-      "name": "scopclaw",
-      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
-      "at": "2026-12-07T08:50:19.653Z",
+      "name": "sac_attack_20",
+      "uuid": "b84e3160bdf04416a09fd5c3655ace34",
+      "at": "2026-12-08T02:01:52.528Z",
+      "sites": 7
+    },
+    {
+      "name": "EntireGalaxy",
+      "uuid": "f702d35a58d54df2b7fba2a98de2b16d",
+      "at": "2026-12-08T01:45:07.110Z",
+      "sites": 2
+    },
+    {
+      "name": "Impossible54321",
+      "uuid": "6e72a81d2bbd4c7db58fe329d2f04e64",
+      "at": "2026-12-08T01:37:13.074Z",
+      "sites": 7
+    },
+    {
+      "name": "RoboPlunger",
+      "uuid": "7f26ee0796014927b1185aa389b1d568",
+      "at": "2026-12-08T01:32:41.923Z",
+      "sites": 7
+    },
+    {
+      "name": "warbot45",
+      "uuid": "5567ff3ce6d549f5924f75367705d38e",
+      "at": "2026-12-08T01:03:17.577Z",
       "sites": 7
     },
     {
       "name": "ZenithPawsDev",
       "uuid": "5d729a09e731417095b513cee3b5403d",
-      "at": "2026-12-07T06:17:29.322Z",
+      "at": "2026-12-08T00:13:28.102Z",
+      "sites": 7
+    },
+    {
+      "name": "Irilven",
+      "uuid": "3821acb2bdd6422885b15a5ae2f96cf3",
+      "at": "2026-12-07T23:01:32.713Z",
+      "sites": 7
+    },
+    {
+      "name": "Viltox",
+      "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
+      "at": "2026-12-07T19:46:34.967Z",
+      "sites": 7
+    },
+    {
+      "name": ".ClassyAsh55495",
+      "uuid": "0000000000000000000901f86c6c4bd7",
+      "at": "2026-12-07T13:59:34.249Z",
+      "sites": 7
+    },
+    {
+      "name": "scopclaw",
+      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
+      "at": "2026-12-07T08:50:19.653Z",
       "sites": 7
     },
     {
@@ -19,57 +67,9 @@
       "sites": 7
     },
     {
-      "name": "RoboPlunger",
-      "uuid": "7f26ee0796014927b1185aa389b1d568",
-      "at": "2026-12-07T01:10:44.736Z",
-      "sites": 7
-    },
-    {
-      "name": "warbot45",
-      "uuid": "5567ff3ce6d549f5924f75367705d38e",
-      "at": "2026-12-07T00:48:37.751Z",
-      "sites": 7
-    },
-    {
       "name": "SlipstreamFlare",
       "uuid": "0bf35606a851473bb38bb713d4674fb2",
       "at": "2026-12-07T00:00:18.620Z",
-      "sites": 7
-    },
-    {
-      "name": "PlayerVin",
-      "uuid": "e6c453e633ed4373ba563e705b576978",
-      "at": "2026-12-06T23:39:04.624Z",
-      "sites": 7
-    },
-    {
-      "name": "sac_attack_20",
-      "uuid": "b84e3160bdf04416a09fd5c3655ace34",
-      "at": "2026-12-06T23:06:30.268Z",
-      "sites": 7
-    },
-    {
-      "name": "Soup_Pumpkin",
-      "uuid": "b4dcad57d3ef40318f06cbc310f48588",
-      "at": "2026-12-06T23:04:57.525Z",
-      "sites": 7
-    },
-    {
-      "name": "Impossible54321",
-      "uuid": "6e72a81d2bbd4c7db58fe329d2f04e64",
-      "at": "2026-12-06T23:03:06.722Z",
-      "sites": 7
-    },
-    {
-      "name": "Irilven",
-      "uuid": "3821acb2bdd6422885b15a5ae2f96cf3",
-      "at": "2026-12-06T22:52:20.788Z",
-      "sites": 7
-    },
-    {
-      "name": "Viltox",
-      "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
-      "at": "2026-12-06T19:27:22.499Z",
       "sites": 7
     }
   ]
