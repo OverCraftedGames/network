@@ -51,7 +51,7 @@ a.vsite:hover { --nl: var(--line-strong); transform: translateY(-2px); border-co
 
 /* Rewards */
 .vote-rewards-head { margin-top: 72px; }
-.vrewards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.vrewards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .vreward { padding: 24px; border-top: 3px solid var(--accent); overflow: hidden; }
 .vreward::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 130px; pointer-events: none;

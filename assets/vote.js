@@ -7,9 +7,13 @@ window.VOTE = {
     { id: "TopG_org", name: "TopG", url: "https://topg.org/minecraft-servers/server-684319" },
     { id: "minecraft-serverlist-com", name: "Minecraft-Serverlist.com", url: "https://minecraft-serverlist.com/server/5848/vote" },
     { id: "TopMinecraftServers", name: "Top Minecraft Servers", url: "https://topminecraftservers.org/vote/44378" },
-    { id: "MinecraftServersList", name: "MinecraftServers-List", url: "https://minecraftservers-list.com/server/ocg-network/vote" }
+    { id: "MinecraftServersList", name: "MinecraftServers-List", url: "https://minecraftservers-list.com/server/ocg-network/vote" },
+    { id: "MinecraftMP", name: "Minecraft-MP", url: "https://minecraft-mp.com/server/368054/vote/" },
+    { id: "PlanetMinecraft", name: "Planet Minecraft", url: "https://www.planetminecraft.com/server/ocg-network/vote/" },
+    { id: "MCServers", name: "MC-Servers", url: "https://mc-servers.com/vote/7527" }
   ],
   cooldown: 24,
+  needed: 7, // sites in a day for the vote keys (and a streak day)
   commands: [
     ["/vote", "the vote links in game"],
     ["/vote next", "when each site is ready again"],
@@ -22,13 +26,19 @@ window.VOTE = {
           label: "Every vote",
           title: "Each site, every day",
           items: [["coin", "<b>$50</b> in-game money"], ["check", "<b>10</b> claim blocks"]],
-          note: "That's up to $350 and 70 claim blocks a day across all seven sites."
+          note: "That's up to $500 and 100 claim blocks a day across all ten sites."
         },
         {
-          label: "All sites",
-          title: "All seven in one day",
+          label: "7 sites",
+          title: "Any seven in one day",
           items: [["key", "<b>2 Vote Keys</b>"], ["key", "<b>2 more</b> with double vote keys"]],
           note: "Double vote keys come with any OCG+ tier, or the Prism and Radiant ranks. You also get a shout-out in chat."
+        },
+        {
+          label: "All 10 sites",
+          title: "All ten in one day",
+          items: [["key", "<b>1 random crate key</b>, on top of the 7-site keys"]],
+          note: "Carbon 50%, Plasma 30%, Fusion 15% or Iridium 5%. The same odds for everyone."
         },
         {
           label: "Vote party",
@@ -40,7 +50,7 @@ window.VOTE = {
       streak: {
         days: [2, 4, 6, 8, 10, 12, 14],
         windowHours: 36,
-        text: "A day counts once you've voted on all seven sites. Finish the next day within 36 hours, or the streak starts again from day 1. After day 7 a fresh week begins."
+        text: "A day counts once you've voted on any seven sites, at least 20 hours after your last one. Finish the next day within 36 hours, or the streak starts again from day 1. After day 7 a fresh week begins."
       },
       tiers: {
         every: 35,
@@ -197,12 +207,13 @@ window.VOTE = {
     const total = SITES.length;
     return `<ol class="voters">${list.map((v) => {
       const all = total && v.sites >= total;
+      const hit = all || (VOTE.needed && v.sites >= VOTE.needed);
       return `
         <li class="voter">
           <img src="https://mc-heads.net/avatar/${encodeURIComponent(v.uuid || v.name)}/48" alt="" width="36" height="36" loading="lazy"
             onerror="this.onerror=null;this.src='https://mc-heads.net/avatar/MHF_Steve/48'">
           <span class="voter__name">${esc(v.name)}</span>
-          <span class="voter__meta">${v.sites && total ? `<span class="voter__sites${all ? " voter__sites--all" : ""}">${all ? "All sites" : `${v.sites}/${total}`}</span>` : ""}
+          <span class="voter__meta">${v.sites && total ? `<span class="voter__sites${hit ? " voter__sites--all" : ""}">${all ? "All sites" : `${v.sites}/${total}`}</span>` : ""}
             <time datetime="${new Date(v.at).toISOString()}">${ago(v.at)}</time></span>
         </li>`;
     }).join("")}</ol>`;
