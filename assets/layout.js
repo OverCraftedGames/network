@@ -176,12 +176,27 @@
 
     <div class="toast" id="toast" role="status" hidden></div>`);
 
-  // Sale banner
-  const sale = cfg.sale;
-  const preview = new URLSearchParams(location.search).has("sale");
-  const ends = sale && Date.parse(sale.ends);
-  const live = sale && sale.enabled && (preview || (Date.now() >= Date.parse(sale.starts) && Date.now() < ends));
-  if (live) {
+  // Sale banner: live between starts and ends. With sale.tease, a teaser runs from tease.from
+  // until starts (any sale field set in tease overrides it). ?sale previews the live banner,
+  // ?sale=tease the teaser.
+  const base = cfg.sale;
+  const params = new URLSearchParams(location.search);
+  const preview = params.has("sale");
+  const now = Date.now();
+  const starts = base && Date.parse(base.starts);
+  const ends = base && Date.parse(base.ends);
+  const tease = base && base.tease;
+  const phase = !base || !base.enabled ? null
+    : preview ? (params.get("sale") === "tease" && tease ? "tease" : "live")
+    : now >= starts && now < ends ? "live"
+    : tease && now >= Date.parse(tease.from) && now < starts ? "tease" : null;
+  if (phase) {
+    const baseGift = base.gift || base.keys;
+    const sale = phase === "tease" ? { ...base, ...tease,
+      offer: base.offer && { ...base.offer, ...(tease.offer || {}) },
+      gift: baseGift && { ...baseGift, ...(tease.gift || {}) } } : base;
+    const target = phase === "tease" ? starts : ends;
+    const left = phase === "tease" ? "Starts in" : "Ends in";
     const show = sale.show || {};
     const href = sale.link || "shop";
     const when = (iso) => new Date(iso).toLocaleString(undefined,
@@ -215,8 +230,8 @@
               <h2 class="sale__title">${sale.headline}</h2>
               <p class="sale__dates">${when(sale.starts)} → ${when(sale.ends)}</p>
             </div>
-            <div class="sale__clock" aria-label="Time left in the sale">
-              <span class="sale__ends">Ends in</span>
+            <div class="sale__clock" aria-label="${phase === "tease" ? "Time until the sale starts" : "Time left in the sale"}">
+              <span class="sale__ends">${left}</span>
               <div class="sale__units">${clock("d", "days")}${clock("h", "hrs")}${clock("m", "min")}${clock("s", "sec")}</div>
             </div>
           </div>
@@ -230,7 +245,7 @@
           </div>
           <div class="sale__foot">
             <p>${sale.thanks || ""}</p>
-            <a class="btn btn--sale" href="${href}">Shop the sale</a>
+            <a class="btn btn--sale" href="${href}">${sale.button || "Shop the sale"}</a>
           </div>
         </div>
       </section>`;
@@ -241,7 +256,7 @@
           <span class="wrap salebar__inner">
             <b class="salebar__name">${sale.name}</b>
             <span class="salebar__text">${sale.headline}</span>
-            <span class="salebar__left">Ends in <b data-sale-short></b></span>
+            <span class="salebar__left">${left} <b data-sale-short></b></span>
             <span class="salebar__go">Shop now →</span>
           </span>
         </a>`);
@@ -257,10 +272,13 @@
 
     const pad = (n) => String(n).padStart(2, "0");
     const tick = () => {
-      let s = Math.max(0, Math.floor((ends - Date.now()) / 1000));
+      let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
       if (s === 0 && !preview) {
+        clearInterval(timer);
+        // The teaser turns into the sale itself; the sale just goes away
+        if (phase === "tease") return location.reload();
         document.querySelectorAll(".salebar, .sale-wrap").forEach((el) => el.remove());
-        return clearInterval(timer);
+        return;
       }
       const d = Math.floor(s / 86400); s %= 86400;
       const h = Math.floor(s / 3600); s %= 3600;

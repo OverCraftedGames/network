@@ -20,6 +20,8 @@ window.STORE_CONFIG = {
   // sale banner: shows between starts and ends; ?sale previews it any time.
   // tiers: spend tiers ("the more you grab"); with none, offer shows a flat deal instead.
   // gift: a free reward box (icon is a sprite id from layout.js, i-key by default).
+  // tease: shown from tease.from until starts; its fields override the sale's (offer and gift
+  // field by field). ?sale=tease previews it.
   sale: {
     enabled: true,
     show: { topbar: true, home: true, store: true },
@@ -41,7 +43,15 @@ window.STORE_CONFIG = {
       text: "Spend <b>$40</b> or more in one order and get the <b>Christmas Plushies Pack</b>: nine festive plushies, from <b>Juniper the Reindeer</b> to <b>Flurry the Snowman</b>.",
       claim: "Claim it in game with <code class=\"cmd\">/storerewards</code> on Survival."
     },
-    thanks: "Every purchase keeps the network running. Merry Christmas, and thank you for supporting us!"
+    thanks: "Every purchase keeps the network running. Merry Christmas, and thank you for supporting us!",
+    tease: {
+      from: "2026-12-14T00:00:00-05:00",
+      headline: "20% off everything from Dec 19, and a free plushie pack right now",
+      offer: { title: "Everything goes 20% off on Dec 19" },
+      note: "Prices drop automatically when the sale starts. No code needed.",
+      gift: { title: "Free Christmas Plushies Pack: on now" },
+      button: "Shop now"
+    }
   },
   checkoutTheme: "dark",
   checkoutColors: [
