@@ -186,6 +186,24 @@
     const href = sale.link || "shop";
     const when = (iso) => new Date(iso).toLocaleString(undefined,
       { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+    // Spend tiers when the sale has them, else a flat offer
+    const tiers = sale.tiers || [];
+    const note = sale.note || sale.tiersNote || "";
+    const deal = tiers.length ? `<div>
+              <h3>The more you grab, the more you save</h3>
+              <ul class="sale__tiers">${tiers.map((t) => `
+                <li style="--tier:${t.color}"><span>Spend <b>${t.spend}+</b></span><b class="sale__off">${t.off}% off</b></li>`).join("")}
+              </ul>
+              <p class="sale__note">${note}</p>
+            </div>` : sale.offer ? `<div class="sale__offer">
+              <p class="sale__big">${sale.offer.off}%<small>off</small></p>
+              <div>
+                <h3>${sale.offer.title}</h3>
+                <p>${sale.offer.text}</p>
+                <p class="sale__note">${note}</p>
+              </div>
+            </div>` : "";
+    const gift = sale.gift || sale.keys;
     const clock = (unit, label) => `<span class="sale__unit"><b data-sale-${unit}>00</b><small>${label}</small></span>`;
 
     const card = () => `
@@ -202,18 +220,12 @@
               <div class="sale__units">${clock("d", "days")}${clock("h", "hrs")}${clock("m", "min")}${clock("s", "sec")}</div>
             </div>
           </div>
-          <div class="sale__body">
-            <div>
-              <h3>The more you grab, the more you save</h3>
-              <ul class="sale__tiers">${(sale.tiers || []).map((t) => `
-                <li style="--tier:${t.color}"><span>Spend <b>${t.spend}+</b></span><b class="sale__off">${t.off}% off</b></li>`).join("")}
-              </ul>
-              <p class="sale__note">${sale.tiersNote || ""}</p>
-            </div>
-            ${sale.keys ? `<div class="sale__keys">
-              <h3><svg width="20" height="20" aria-hidden="true"><use href="#i-key"/></svg>${sale.keys.title}</h3>
-              <p>${sale.keys.text}</p>
-              <p>${sale.keys.claim}</p>
+          <div class="sale__body${deal && gift ? "" : " sale__body--one"}">
+            ${deal}
+            ${gift ? `<div class="sale__keys">
+              <h3><svg width="20" height="20" aria-hidden="true"><use href="#${gift.icon || "i-key"}"/></svg>${gift.title}</h3>
+              <p>${gift.text}</p>
+              <p>${gift.claim}</p>
             </div>` : ""}
           </div>
           <div class="sale__foot">

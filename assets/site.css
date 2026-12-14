@@ -1109,6 +1109,12 @@ a.tile:hover { --nl: var(--line-strong); transform: translateY(-2px); border-col
 .sale__tiers b { color: var(--text); }
 .sale__off { color: var(--tier) !important; font-weight: 800; }
 .sale__note { margin: 12px 0 0; color: var(--muted); font-size: 0.9rem; }
+.sale__body--one { grid-template-columns: 1fr; }
+.sale__offer { display: flex; align-items: center; gap: 22px; }
+.sale__offer p { margin: 0; color: var(--text-2); }
+.sale__offer .sale__note { margin-top: 10px; }
+.sale__big { display: flex; flex-direction: column; align-items: center; flex: none; color: var(--sale) !important; font: 800 3.4rem/0.9 var(--display); letter-spacing: -0.03em; }
+.sale__big small { margin-top: 6px; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
 .sale__keys p { margin: 0 0 10px; color: var(--text-2); }
 .sale__keys b { color: var(--text); }
 .sale__foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
@@ -1122,4 +1128,6 @@ a.tile:hover { --nl: var(--line-strong); transform: translateY(-2px); border-col
   .sale__clock { width: 100%; }
   .salebar__text { display: none; }
   .btn--sale { width: 100%; }
+  .sale__offer { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .sale__big { flex-direction: row; align-items: baseline; gap: 10px; }
 }
