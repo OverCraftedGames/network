@@ -1,6 +1,12 @@
 {
   "survival": [
     {
+      "name": "Lapid_Pope",
+      "uuid": "014fd9e9eaae42e58a5cff3ce25f83ad",
+      "at": "2026-12-17T16:21:36.499Z",
+      "sites": 10
+    },
+    {
       "name": "Viltox",
       "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
       "at": "2026-12-17T11:18:48.259Z",
@@ -64,12 +70,6 @@
       "name": "Irilven",
       "uuid": "3821acb2bdd6422885b15a5ae2f96cf3",
       "at": "2026-12-16T22:31:18.729Z",
-      "sites": 10
-    },
-    {
-      "name": "sunssoda",
-      "uuid": "ed1cbc15651a4a9c822e42e5e02d6c3e",
-      "at": "2026-12-16T14:06:26.121Z",
       "sites": 10
     }
   ]
