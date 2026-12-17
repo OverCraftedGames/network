@@ -1,6 +1,18 @@
 {
   "survival": [
     {
+      "name": "Viltox",
+      "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
+      "at": "2026-12-17T11:18:48.259Z",
+      "sites": 10
+    },
+    {
+      "name": "ickyacky",
+      "uuid": "d434d20285d5409cb489a4a11a0a99fa",
+      "at": "2026-12-17T09:52:22.077Z",
+      "sites": 10
+    },
+    {
       "name": "scopclaw",
       "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
       "at": "2026-12-17T09:14:15.913Z",
@@ -55,21 +67,9 @@
       "sites": 10
     },
     {
-      "name": "ickyacky",
-      "uuid": "d434d20285d5409cb489a4a11a0a99fa",
-      "at": "2026-12-16T22:22:11.190Z",
-      "sites": 10
-    },
-    {
       "name": "sunssoda",
       "uuid": "ed1cbc15651a4a9c822e42e5e02d6c3e",
       "at": "2026-12-16T14:06:26.121Z",
-      "sites": 10
-    },
-    {
-      "name": "sac_attack_20",
-      "uuid": "b84e3160bdf04416a09fd5c3655ace34",
-      "at": "2026-12-16T02:32:47.674Z",
       "sites": 10
     }
   ]
