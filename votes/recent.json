@@ -1,9 +1,15 @@
 {
   "survival": [
     {
+      "name": "SlipstreamFlare",
+      "uuid": "0bf35606a851473bb38bb713d4674fb2",
+      "at": "2026-12-19T20:28:13.194Z",
+      "sites": 8
+    },
+    {
       "name": "RoboPlunger",
       "uuid": "7f26ee0796014927b1185aa389b1d568",
-      "at": "2026-12-19T19:42:49.887Z",
+      "at": "2026-12-19T19:44:05.652Z",
       "sites": 10
     },
     {
@@ -64,12 +70,6 @@
       "name": "Viltox",
       "uuid": "e5f751798a7d4f4cbe41cd93bb7e64f3",
       "at": "2026-12-18T18:53:30.614Z",
-      "sites": 10
-    },
-    {
-      "name": "sac_attack_20",
-      "uuid": "b84e3160bdf04416a09fd5c3655ace34",
-      "at": "2026-12-17T22:28:13.467Z",
       "sites": 10
     }
   ]
