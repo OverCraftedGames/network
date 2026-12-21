@@ -1,13 +1,19 @@
 {
   "survival": [
     {
+      "name": "sac_attack_20",
+      "uuid": "b84e3160bdf04416a09fd5c3655ace34",
+      "at": "2026-12-20T23:20:03.539Z",
+      "sites": 10
+    },
+    {
       "name": "PlayerVin",
       "uuid": "e6c453e633ed4373ba563e705b576978",
       "at": "2026-12-20T18:43:16.726Z",
       "sites": 10
     },
     {
-      "name": "kyladybug",
+      "name": "Kyladybug",
       "uuid": "ab8c3313d148486f9b019b24c6c7719d",
       "at": "2026-12-20T16:52:10.258Z",
       "sites": 9
@@ -65,12 +71,6 @@
       "uuid": "0bf35606a851473bb38bb713d4674fb2",
       "at": "2026-12-19T20:28:13.194Z",
       "sites": 8
-    },
-    {
-      "name": "barbunboy31",
-      "uuid": "539781f6097d495493e233ea3fe113ba",
-      "at": "2026-12-19T18:23:30.984Z",
-      "sites": 4
     }
   ]
 }
