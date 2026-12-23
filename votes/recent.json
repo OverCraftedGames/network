@@ -1,6 +1,18 @@
 {
   "survival": [
     {
+      "name": "Kyladybug",
+      "uuid": "ab8c3313d148486f9b019b24c6c7719d",
+      "at": "2026-12-23T17:23:06.745Z",
+      "sites": 10
+    },
+    {
+      "name": "RoboPlunger",
+      "uuid": "7f26ee0796014927b1185aa389b1d568",
+      "at": "2026-12-23T17:21:05.403Z",
+      "sites": 10
+    },
+    {
       "name": "scopclaw",
       "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
       "at": "2026-12-23T09:06:30.747Z",
@@ -34,18 +46,6 @@
       "name": "Irilven",
       "uuid": "3821acb2bdd6422885b15a5ae2f96cf3",
       "at": "2026-12-22T20:53:58.846Z",
-      "sites": 10
-    },
-    {
-      "name": "Kyladybug",
-      "uuid": "ab8c3313d148486f9b019b24c6c7719d",
-      "at": "2026-12-22T17:15:50.982Z",
-      "sites": 10
-    },
-    {
-      "name": "RoboPlunger",
-      "uuid": "7f26ee0796014927b1185aa389b1d568",
-      "at": "2026-12-22T17:12:55.024Z",
       "sites": 10
     },
     {
