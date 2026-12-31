@@ -1,15 +1,15 @@
 [
   {
-    "name": "scopclaw",
-    "uuid": "5b4eaf002968493ca73a75d2b7679ca3"
-  },
-  {
     "name": "Irilven",
     "uuid": "3821acb2bdd6422885b15a5ae2f96cf3"
   },
   {
     "name": "ZenithPawsDev",
     "uuid": "5d729a09e731417095b513cee3b5403d"
+  },
+  {
+    "name": "scopclaw",
+    "uuid": "5b4eaf002968493ca73a75d2b7679ca3"
   },
   {
     "name": "Soup_Pumpkin",
@@ -42,9 +42,5 @@
   {
     "name": "sac_attack_20",
     "uuid": "b84e3160bdf04416a09fd5c3655ace34"
-  },
-  {
-    "name": "qwerty16393",
-    "uuid": "ed3e83460f9342d9a9cbf8af1a95b564"
   }
 ]
