@@ -920,6 +920,8 @@ a.tile:hover { --nl: var(--line-strong); transform: translateY(-2px); border-col
 .srv-row__name:hover { text-decoration: none; }
 .srv-row .online { grid-column: 1; font-size: 0.85rem; }
 .srv-row .pill { grid-column: 2; grid-row: 1; }
+.srv-row__beta { grid-column: 1; }
+.srv-row__beta .pill { grid-column: auto; grid-row: auto; }
 .srv-row__ip { grid-column: 2; grid-row: 1 / span 2; font: 600 0.78rem var(--mono); }
 .discord-card__head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
 .discord-card__head img { display: block; }

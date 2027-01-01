@@ -16,11 +16,12 @@ window.NETWORK = {
       id: "skyblock",
       name: "Skyblock",
       page: "skyblock",
-      status: "soon",
-      ip: "",
+      status: "live",
+      beta: "Test beta", // shown instead of the player count, which covers the whole network
+      ip: "play.ocgames.xyz",
       wiki: "https://wiki.ocgames.xyz/skyblock/",
-      blurb: "Start on a rock in the sky and build it into an empire. The next OCG server.",
-      tags: ["Islands", "Coming soon"]
+      blurb: "Start on a rock in the sky and grow it into a home, with minions, settlers and an Island Spirit.",
+      tags: ["Islands", "Minions", "Settlers", "Sky weather"]
     }
   ],
 
@@ -139,7 +140,6 @@ window.NETWORK = {
     }
   },
 
-  // TODO: skyblock
   creditUses: {
     survival: [
       "Chat tags and join messages",
@@ -148,9 +148,10 @@ window.NETWORK = {
       "Claim blocks and quality-of-life unlocks"
     ],
     skyblock: [
-      "Island cosmetics and themes",
-      "Crate keys",
-      "Chat tags and join messages"
+      "Join messages and particle trails",
+      "Minions and sell wands",
+      "Plushies",
+      "OCG+ for four weeks"
     ]
   },
 

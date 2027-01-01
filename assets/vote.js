@@ -16,8 +16,8 @@ window.VOTE = {
   needed: 7, // sites in a day for the vote keys (and a streak day)
   commands: [
     ["/vote", "the vote links in game"],
-    ["/vote next", "when each site is ready again"],
-    ["/votetiers", "your tier and what's next"]
+    ["/vote next", "when each site is ready again (Survival)"],
+    ["/votetiers", "your tier and what's next (Survival)"]
   ],
   servers: {
     survival: {
@@ -61,8 +61,40 @@ window.VOTE = {
         extras: "Some tiers also add more homes, player warps, auction house slots and a player vault."
       }
     },
+    // same as the wiki's Skyblock voting page
     skyblock: {
-      // TODO: skyblock rewards
+      rewards: [
+        {
+          label: "Every vote",
+          title: "Each site, every day",
+          items: [["coin", "<b>500</b> Skyblock coins"]],
+          note: "That's up to 5,000 coins a day across all ten sites."
+        },
+        {
+          label: "7 sites",
+          title: "Any seven in one day",
+          items: [["key", "<b>2 Vote Keys</b>"], ["key", "<b>2 more</b> with double vote keys"]],
+          note: "Double vote keys come with any OCG+ tier, or the Prism and Radiant ranks."
+        },
+        {
+          label: "All 10 sites",
+          title: "All ten in one day",
+          items: [["key", "<b>1 more Vote Key</b>, or 2 with double vote keys"]],
+          note: "On top of the 7-site keys."
+        },
+        {
+          label: "Milestones",
+          title: "Your all-time votes",
+          items: [["key", "Every 5th: a <b>Vote Key</b>"], ["key", "Every 25th: a <b>Breeze Key</b> and 2,500 coins"], ["key", "Every 100th: a <b>Rainbow Key</b>"]],
+          note: "They stack, so your 100th vote gives all three."
+        },
+        {
+          label: "Vote party",
+          title: "Every 100 server votes",
+          items: [["key", "A <b>Drizzle Key</b> for everyone online on Skyblock"]],
+          note: "Every vote from every player counts towards it."
+        }
+      ]
     }
   }
 };
@@ -232,7 +264,7 @@ window.VOTE = {
     const commands = VOTE.commands;
     const tabs = servers.map((s) => `
       <button type="button" role="tab" data-vote-server="${esc(s.id)}" aria-selected="${s.id === current}"
-        style="--accent: var(--${esc(s.id)})">OCG ${esc(s.name)}${s.status !== "live" ? ` <span class="pill">Soon</span>` : ""}</button>`).join("");
+        style="--accent: var(--${esc(s.id)})">OCG ${esc(s.name)}${s.status !== "live" ? ` <span class="pill">Soon</span>` : ""}${s.beta ? ` <span class="pill">Beta</span>` : ""}</button>`).join("");
 
     const hasRewards = (def.rewards || []).length || def.streak || def.tiers;
     root.innerHTML = `

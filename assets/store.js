@@ -343,7 +343,7 @@
 
       const tabs = servers.map((s) => `
         <button type="button" role="tab" data-rank-server="${esc(s.id)}" aria-selected="${s.id === rankServer}"
-          style="--accent: var(--${esc(s.id)})">OCG ${esc(s.name)}${s.status !== "live" ? ` <span class="pill">Soon</span>` : ""}</button>`).join("");
+          style="--accent: var(--${esc(s.id)})">OCG ${esc(s.name)}${s.status !== "live" ? ` <span class="pill">Soon</span>` : ""}${s.beta ? ` <span class="pill">Beta</span>` : ""}</button>`).join("");
 
       const head = ladder.map((r, i) => {
         const p = pkgNamed(pkgs, r.name, i);
@@ -363,6 +363,8 @@
 
       const soonNote = server.status !== "live"
         ? `<tr class="note"><td colspan="${cols + 1}">OCG ${esc(server.name)} isn't open yet. A rank you buy now gets these perks there from launch.</td></tr>`
+        : server.beta
+        ? `<tr class="note"><td colspan="${cols + 1}">OCG ${esc(server.name)} is in a test beta. Your rank stays through the March 1 reset.</td></tr>`
         : "";
 
       el.innerHTML = `
@@ -392,7 +394,7 @@
     document.querySelectorAll("[data-credit-uses]").forEach((el) => {
       el.innerHTML = NET.servers.map((s) => `
         <div class="panel surface" style="--accent: var(--${esc(s.id)})">
-          <p class="label">OCG ${esc(s.name)}${s.status !== "live" ? " · coming soon" : ""}</p>
+          <p class="label">OCG ${esc(s.name)}${s.status !== "live" ? " · coming soon" : s.beta ? " · " + esc(s.beta.toLowerCase()) : ""}</p>
           <h3>Spend Credits on</h3>
           <ul>${(NET.creditUses[s.id] || []).map((u) => `<li>${esc(u)}</li>`).join("")}</ul>
         </div>`).join("");
@@ -444,7 +446,9 @@
             <a class="srv-row__name" href="${esc(s.page)}">OCG <span>${esc(s.name)}</span></a>
             ${soon
               ? `<span class="pill">Coming soon</span>`
-              : `<span class="online" data-status="${esc(s.ip)}"><span class="dot"></span><span>Checking…</span></span>
+              : `${s.beta
+                  ? `<span class="srv-row__beta"><span class="pill">${esc(s.beta)}</span></span>`
+                  : `<span class="online" data-status="${esc(s.ip)}"><span class="dot"></span><span>Checking…</span></span>`}
                  <button type="button" class="copy-btn srv-row__ip" data-copy="${esc(s.ip)}" title="Copy IP">${esc(s.ip)}</button>`}
           </div>`;
       }).join("");
@@ -463,7 +467,9 @@
               <div class="server__meta">
                 ${soon
                   ? `<span class="pill">Coming soon</span>`
-                  : `<span class="online" data-status="${esc(s.ip)}"><span class="dot"></span><span>Checking…</span></span>
+                  : `${s.beta
+                      ? `<span class="pill">${esc(s.beta)}</span>`
+                      : `<span class="online" data-status="${esc(s.ip)}"><span class="dot"></span><span>Checking…</span></span>`}
                      <span class="server__ip">${esc(s.ip)}</span>`}
                 <span class="server__go">${soon ? "Find out more" : "Play"} →</span>
               </div>
