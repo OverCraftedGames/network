@@ -1,6 +1,12 @@
 {
   "survival": [
     {
+      "name": "scopclaw",
+      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
+      "at": "2027-01-01T10:41:22.448Z",
+      "sites": 10
+    },
+    {
       "name": "Fatboy6951",
       "uuid": "e8c4f4045433494abbe5214dee07f72d",
       "at": "2027-01-01T02:15:59.598Z",
@@ -31,12 +37,6 @@
       "sites": 10
     },
     {
-      "name": "scopclaw",
-      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
-      "at": "2026-12-31T08:25:15.244Z",
-      "sites": 10
-    },
-    {
       "name": "RoboPlunger",
       "uuid": "7f26ee0796014927b1185aa389b1d568",
       "at": "2026-12-31T03:37:00.003Z",
@@ -52,7 +52,7 @@
       "name": ".ClassyAsh55495",
       "uuid": "0000000000000000000901f86c6c4bd7",
       "at": "2026-12-30T22:35:45.420Z",
-      "sites": 10
+      "sites": 3
     },
     {
       "name": "ApathyOnHigh",
