@@ -1,6 +1,18 @@
 {
   "survival": [
     {
+      "name": "scopclaw",
+      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
+      "at": "2027-01-02T09:16:17.428Z",
+      "sites": 10
+    },
+    {
+      "name": "LittleRipper123",
+      "uuid": "38eb2d9f4eec4fee84354e68f6f9b51a",
+      "at": "2027-01-02T03:42:43.631Z",
+      "sites": 10
+    },
+    {
       "name": "Fatboy6951",
       "uuid": "e8c4f4045433494abbe5214dee07f72d",
       "at": "2027-01-02T03:07:51.811Z",
@@ -43,12 +55,6 @@
       "sites": 10
     },
     {
-      "name": "scopclaw",
-      "uuid": "5b4eaf002968493ca73a75d2b7679ca3",
-      "at": "2027-01-01T10:41:22.448Z",
-      "sites": 10
-    },
-    {
       "name": "ickyacky",
       "uuid": "d434d20285d5409cb489a4a11a0a99fa",
       "at": "2027-01-01T00:29:58.930Z",
@@ -58,19 +64,13 @@
       "name": "ZenithPawsDev",
       "uuid": "5d729a09e731417095b513cee3b5403d",
       "at": "2026-12-31T00:34:11.793Z",
-      "sites": 10
+      "sites": 3
     },
     {
       "name": ".ClassyAsh55495",
       "uuid": "0000000000000000000901f86c6c4bd7",
       "at": "2026-12-30T22:35:45.420Z",
       "sites": 3
-    },
-    {
-      "name": "ApathyOnHigh",
-      "uuid": "090bbbd7b602437199c5c04d9a2eed32",
-      "at": "2026-12-30T20:30:49.299Z",
-      "sites": 1
     }
   ]
 }
